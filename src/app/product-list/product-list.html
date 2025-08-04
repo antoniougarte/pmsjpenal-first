@@ -1,0 +1,12 @@
+<div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+  <div class="card" *ngFor="let product of products">
+      <img src="https://csscardgenerator.pages.dev/images/placeholder_300_200.png" alt="preview img"/>
+      <div class="card-body">
+          <h2 class="card-title">Nombre del producto: {{ product.name }}</h2>
+          <p class="card-text">Categorìa del producto {{ product.category }}</p>
+          <p class="card-text">Precio: S/ {{ product.price}}</p>
+          <button (click)="agregarAlCarrito(product)"> <span>Añadir al carrito</span></button>
+      </div>
+  </div>
+</div>
+
